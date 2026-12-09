@@ -1,1 +1,1 @@
-# Compiler Engineering Intel at Intel Gdansk
+# Compiler Engineering Intern at Intel Gdansk
